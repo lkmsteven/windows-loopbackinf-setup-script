@@ -21,8 +21,7 @@ for Direct Route Mode on the VIP’s adapter and the ingress adapter (no duplica
 How to run the script:
 1) Open PowerShell as Administrator
 2) cd to the script directory
-3) Set execution policy if needed: Set-ExecutionPolicy RemoteSigned -Scope Process
-4) Run the script: .\loopback-setup.ps1
+3) Run the script: powershell.exe -ExecutionPolicy Bypass -File .\loopback-setup.ps1
 
 #>
 
